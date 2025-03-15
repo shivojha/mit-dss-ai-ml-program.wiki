@@ -2,7 +2,7 @@ Date: March 15, 2025
 -------------------------------------------------------------
 MIT-DSS AI/ML Program Details
 
-Session 1:
+Session 1: On Boarding
 -------------------------------------------------------------------------------------------------------------------------------------------
 Program Onboarding, Curriculam Discussions, Olympus
 
@@ -18,7 +18,7 @@ Model Building & Optimization – Implementing algorithms with Scikit-learn, Ten
 Automation & Scaling – Deploying models and integrating with cloud platforms. While data manipulation is key, Python supports the entire ML pipeline. Mastering it enhances your ability to apply ML concepts effectively. Let us know if you’d like additional resources to strengthen your skills!
 
 
-Session 2:
+Session 2: Types of ML
 --------------------------------------------------------------------------------------------------------------------------------------------------------
 Dataset
 
